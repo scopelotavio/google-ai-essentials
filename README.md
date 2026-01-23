@@ -622,6 +622,112 @@ To overcome these challenges and ensure effective prompt chaining, consider the 
 By employing these strategies, you can generate more accurate and relevant output from an AI tool. As with any other prompting technique, prompt chaining relies on finding the right balance between providing necessary context and avoiding information overload.
 
 
+
+
+
+
+
+
+
+
+# Course 04 - Use AI Responsibly
+
+
+
+
+
+## Bias, drift, and knowledge cutoff
+A key part of being a responsible AI user means knowing how AI works—and where it can fall short. Every AI tool has limitations. Recognizing these limitations can help you evaluate outputs more effectively and use AI in a way that is fair, accurate, and ethical. 
+
+![line][img401]
+
+
+
+### Understanding data bias
+Data bias can be a foundational challenge for many AI tools. It occurs when the data used to train an AI model is skewed, incomplete, or reflects historical or societal biases. Because the tool's output is a direct reflection of its training data, it can learn and even amplify these biases in its responses.
+
+As a responsible user, your role is to guide the tool toward a fair and impartial output. Here are a few ways you can mitigate bias when using AI tools:
+- Be specific about the output you want from your prompt.
+- Include important context about your intended audience and their needs.
+- Provide fair and balanced references for the tool to follow.
+- Use follow-up prompts to correct any output that seems biased or inaccurate.
+
+
+
+### The constraint of knowledge cutoff
+**Knowledge cutoff** is the concept that an AI model is trained at a specific point in time. AI models have a knowledge cutoff because their core knowledge is based on the data they were trained on.
+
+You might notice that some AI tools can provide information about very recent events. Some may do this by performing a live web search to find current information and supplement their answer. It's helpful to think of this as the difference between what the model knows from its training versus what it can look up in the moment. The model's core knowledge isn't being updated, which is why the concept of a knowledge cutoff remains a critical limitation to be aware of.
+
+Responsible AI use requires you to verify time-sensitive information. Always use a search engine or other reliable sources to fact-check statistics, news, or any information about recent events.
+
+**Pro Tip:** Some AI tools tell you their knowledge cutoff date if you ask them directly.
+
+
+
+### Drift in an AI tool's output
+**Drift** is the gradual decline in an AI tool's accuracy and relevance as the real world changes. You might observe drift in two ways:
+- **Factual drift:** This is when the AI's becomes less accurate over time because of its knowledge cutoff. For example, an AI's advice on "current fashion trends" may become less useful the further you get from its training date.
+- **Behavioral drift:** This refers to changes in an AI tool's behavior over time. As developers update models, you might notice that the tool's formatting, tone, or conversational style changes, even when you use the same prompts.
+
+Here are a few ways to manage and mitigate both kinds of drift:
+- **Provide accurate and up-to-date context in your prompts**, especially for topics that change quickly like market trends or technology.
+- **Keep chats focused by starting a new conversation for each specific task**. This also helps to reset the context if a conversation becomes too long or the output starts to feel off-topic.
+- **Be explicit** with clear and specific instructions in your prompts.
+
+### Being the human-in-the-loop
+Being the "human-in-the-loop" means you are always the final judge of an AI's output. This is especially important when using more automated AI assistants or agents. While these tools can handle tasks more independently, they are still subject to the same limitations of bias, knowledge cutoff, and drift. Understanding these limitations is critical for setting up and supervising automated tools responsibly to ensure they continue to operate in a safe and helpful way over time. 
+
+
+
+
+
+## Checklist for using AI responsibly
+When you use a generative AI tool, you're in the driver's seat. The tool provides computational power, but you provide direction, judgment, and critical thinking. Using AI responsibly means being thoughtful and intentional with your prompts to ensure the quality, safety, and accuracy of the outputs. 
+
+This reading provides a set of key practices to help you make responsible choices each time you use AI.
+
+![line][img401]
+
+### Principles of responsible AI use
+Applying the following four principles helps you use AI tools both responsibly and effectively.
+
+1. **Be clear and specific in your prompts**
+Vague or ambiguous prompts can lead to generic outputs. The more specific you are in your instructions, the more you guide the AI tool away from unhelpful assumptions and toward the nuanced output you actually want. Being specific is a key part of using AI responsibly.
+
+2. **Protect sensitive information**
+This is a crucial responsibility for every AI user. Public AI tools are not the place for personal, confidential, or sensitive data. Before entering any prompt, it’s a good idea to pause and ask yourself: Am I including data in my prompt that someone else might expect me to keep private?
+
+Here are a few practical ways to protect sensitive information when prompting:
+- Use placeholders by referring to people, projects, or places with generic names.
+- Frame prompts around the task you need done, not the people involved.
+- Input only relevant context needed to complete the task, rather than entire documents.
+
+**Pro tip:** Check out how to adjust your privacy settings and manage your conversation history in Gemini.
+
+3. **Provide high-quality information**
+The quality of an AI tool's output can reflect the quality of the references you provide. If you give the tool examples or data that are biased, outdated, or contain errors, the tool is likely to reproduce those same flaws in its response.
+
+You should always try to provide inputs that are as accurate and unbiased as possible. Before using a piece of text or data as an example, ask yourself: Does this information represent a fair and balanced perspective? Is it from a source I trust?
+
+By providing fair and factual inputs, you guide the tool toward creating a more responsible and accurate output.
+
+4. **Always verify the output**
+No matter how good your prompt is, the final responsibility for the output is yours. You are the essential human-in-the-loop who must be the final judge of accuracy, tone, and appropriateness.
+
+Here is a simple workflow to apply this principle:
+- Review the output to ensure it meets your goals.
+- Fact-check any claims or data by cross-referencing the information.
+- Revise the content yourself by treating the AI-generated text as a first draft.
+
+**Pro tip:** Some AI tools can help you fact-check their own responses. You can learn more about 
+[how to use the double-check feature in Gemini](https://support.google.com/gemini/answer/14143489?hl=en&co=GENIE.Platform%3DAndroid) to evaluate its responses.
+
+Ultimately, being a responsible AI user means combining the capabilities of the tool with your own critical thinking and judgment. By practicing each of these principles, you do more than just get better outputs—you contribute to a safer and more ethical use of AI.
+
+
+
+
 # Others
 
 
