@@ -728,6 +728,62 @@ Ultimately, being a responsible AI user means combining the capabilities of the 
 
 
 
+
+
+
+
+
+
+# Course 05 - Stay Ahead of the AI Curve
+
+
+
+## Stay up to date with AI
+Like many technologies, artificial intelligence (AI) is continually evolving, with new tools and breakthroughs announced almost daily. Staying informed about these changes is key to enhancing your work and optimizing your skillset. This guide provides a practical toolkit of strategies and resources to help you keep your AI knowledge up-to-date.
+
+![line][img501]
+
+Create an AI Information toolkit
+Forming a habit of staying informed doesn't have to be time-consuming. The goal is to create a personal, curated collection of sources that you can turn to regularly. Your toolkit can be as simple as a dedicated bookmark folder in your browser, a watchlist, or even a collection of links from trusted sources in a note-taking app. Use any combination of the following strategies to start building your own toolkit: 
+
+![Several icons depicting various types of journals, articles, and resources][img502]
+
+- **Curate a reading list:** Find a few trusted newsletters or blogs that summarize the week's biggest AI news. A good strategy is to pair an aggregator newsletter like [The Neuron](https://www.theneuron.ai/) with primary sources like the official [Google DeepMind Blog](https://deepmind.google/discover/blog/) for research breakthroughs and [The Keyword](https://blog.google/products/gemini/) for the latest Gemini product news.
+
+- **Follow the conversation:** A lot of AI news and discussion happens in real-time on social and professional networks. Follow [the official Google page on LinkedIn](https://www.linkedin.com/company/google/posts/?feedView=all), or [Stanford's Institute for Human-Centered Artificial Intelligence HAI](https://www.linkedin.com/company/stanfordhai/posts/?feedView=all), where industry leaders, and prominent researchers share the latest developments as they happen.
+
+- **Listen and watch:** Use your commute or downtime to learn by listening to podcasts or watching videos. A great place to start is the [Hard Fork podcast](https://www.nytimes.com/column/hard-fork) from The New York Times, which offers insightful weekly conversations about the latest in AI. Resources like these are great for understanding the context and stories behind the headlines.
+
+- **Experiment with new tools:** Perhaps the most effective way to understand advancements in AI is to use them. When a new AI tool or feature is released, take a few minutes to try it out. This hands-on experience will give you a much deeper and more practical understanding of a tool's capabilities than just reading about it.
+
+The world of AI can feel like it's moving at lightning speed. Staying informed isn't about knowing everything—it's about creating a simple, consistent learning habit. Curating your own toolkit of trusted resources helps turn the latest AI developments into a manageable stream of inspiration. This approach empowers you to discover new possibilities and stay confident in a rapidly changing world.
+
+
+
+
+
+## ake the next step with Google Prompting Essentials
+Ready to put AI to work for you?  In this module, you’ll get an exclusive preview of [Google Prompting Essentials](https://www.coursera.org/specializations/prompting-essentials-google), a self-paced program developed by AI experts at Google that teaches you how to get the most out of generative AI tools in 5 easy steps. In the full specialization, you’ll apply everything you’ve learned in Google AI Essentials—and more—to unlock the full potential of AI.
+
+Through hands-on activities and real-world examples, Google Prompting Essentials can teach you how to get the most out of AI to:
+
+- **Save time on daily tasks:** Craft tailored emails, brainstorm creative content with ease, build tables and trackers effortlessly, and quickly summarize documents.
+
+- **Uncover and share powerful insights:** Identify patterns in data, create compelling visuals, and even rehearse presentations.
+
+- **Tackle complex projects:** Transform abstract ideas into actionable steps, using AI to role-play conversations, and get expert feedback.
+
+In 5 easy steps, you’ll learn how to craft effective prompts. You’ll also learn more about responsible AI practices and start building a library of reusable prompts so you’re not prompting from scratch every time that you need a little help from AI. And when you complete the courses, you’ll earn a certificate from Google to share with your network and employer, just like with Google AI Essentials.
+
+Explore Google Prompting Essentials, where you can put your expertise into practice!
+
+
+
+
+
+
+
+
 # Others
 
 
@@ -742,3 +798,5 @@ Ultimately, being a responsible AI user means combining the capabilities of the 
 [img302]: /google-ai-essentials/public/images/302_AI-Readings_Graphics_R-011_2.png
 [img303]: /google-ai-essentials/public/images/303_AI-essentials-chain-of-thought-graphic.png 
 [img401]: /google-ai-essentials/public/images/401_image.png
+[img501]: /google-ai-essentials/public/images/501_AI-Readings_Graphics_R-010.png
+[img502]: /google-ai-essentials/public/images/502_AI-Readings_Graphics_R-016.png
